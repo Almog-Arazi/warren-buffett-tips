@@ -201,6 +201,19 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
 .intro .vlinks{margin-top:0}
 .intro .mem{font-size:14px;color:#babcc3;border-top:1px solid #34363c;padding-top:10px}
 @media(max-width:680px){.intro{grid-template-columns:minmax(0,1fr)}.intro .vframe{width:min(100%,280px)}}
+.boss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:16px}
+.bc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.bhead{display:flex;align-items:center;gap:10px}
+.bn{flex:none;width:34px;height:34px;border-radius:50%;background:var(--comm);color:#fff;display:grid;place-items:center;font:400 18px/1 "Secular One",Rubik,sans-serif}
+.bc h3{font-size:21px}
+.say{background:color-mix(in srgb,var(--comm) 9%,var(--card));border-radius:14px;padding:12px 14px}
+.say .lbl{display:block;font-size:13px;font-weight:700;color:var(--comm)}
+.say p{margin:2px 0 0;font-size:18px;font-weight:500;line-height:1.4;transition:filter .25s}
+.why{margin:0}
+.bc .src{margin-top:auto}
+.boss.hide .say{cursor:pointer}
+.boss.hide .say:not(.open) p{filter:blur(7px);user-select:none}
+.boss.hide .say:not(.open) .lbl::after{content:" · מה היית אומר? לחץ כדי לחשוף"}
 .dv{display:block;width:100%;text-align:start;margin:0 0 10px;padding:12px 14px;border-radius:16px;border:1.5px dashed var(--comm);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px;--k:var(--comm)}
 .dv b{display:block;font-size:17px}
 @media(max-width:720px){.vgrid{grid-template-columns:minmax(0,1fr)}}
@@ -216,7 +229,7 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
 <header class="hero band" id="today">
   <div class="wrap">
     <nav class="nav scroll" aria-label="ניווט באתר">
-      <a href="#today">היום</a><a href="#plan">לוח החודש</a><a href="#advice">שתי העצות</a><a href="#videos">סרטונים</a><a href="#tools">ארגז כלים</a><a href="#tests">מבחנים ותרגול</a><a href="#books">ספרים</a>
+      <a href="#today">היום</a><a href="#plan">לוח החודש</a><a href="#advice">שתי העצות</a><a href="#videos">סרטונים</a><a href="#boss">מול הבוס</a><a href="#tools">ארגז כלים</a><a href="#tests">מבחנים ותרגול</a><a href="#books">ספרים</a>
     </nav>
     <div class="top">
       <div>
@@ -316,6 +329,15 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
     <p class="sub">כ־40 דקות צפייה בסך הכול. כל סרטון משויך ליום בתוכנית ומגיע עם תרגיל אחד שהופך את הצפייה לפעולה.</p>
     <p class="vmode" id="vmode"></p>
     <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>
+
+<section class="band alt" id="boss">
+  <div class="wrap">
+    <h2>איך לדבר עם הבוס: 6 מצבים, משפט אחד לכל מצב</h2>
+    <p class="sub">משפטים מוכנים למצבים שחוזרים בעבודה, כל אחד עם העיקרון שמאחוריו. בהשראת סדרת טיפים של Tamar Cohen בטיקטוק.</p>
+    <button class="chip" id="practice" aria-pressed="false">מצב תרגול: הסתר את המשפטים</button>
+    <div class="boss" id="bossList"></div>
   </div>
 </section>
 
@@ -595,6 +617,19 @@ const play=e=>{const a=e.target.closest('.vplay');if(!a||!embedOK)return;
 $('#vgrid').addEventListener('click',e=>{const d=e.target.closest('.vday');if(d){pick(+d.dataset.d,true);return}play(e)});
 $('.intro').addEventListener('click',play);
 $('#dvid').addEventListener('click',e=>{const b=e.target.closest('.dv');if(!b)return;const c=document.getElementById('vid-'+b.dataset.v);if(c)c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
+
+const BOSS=[
+['כשמוסיפים לך עוד משימה','"בשמחה. איזו משימה לשים בהמתנה כדי שאספיק את זה?"','לא אומרים לא, מראים את המחיר. הבוס בוחר את סדר העדיפויות, ואתה לא נקבר.','מתחבר ל: שאלות "איך" ו"מה" של ווס'],
+['כשמגיעה הודעה ב־22:00','בלילה לא עונים. בבוקר: "ראיתי, מטפל בזה הבוקר."','התשובה מגיעה, רק לא בעשר בלילה. חלון השינה שלך הוא גבול כמו כל גבול אחר.','מתחבר ל: חלון השינה מהבסיס היומי'],
+['כשמרגישים עומס מטורף','"כדי לעשות את זה טוב, אני צריך 30 דקות ביום בלי פגישות."','בקשה מוגדרת עובדת טוב יותר מ"אני קורס". אומרים מה צריך, במספרים.','מתחבר ל: אינטרסים במקום עמדות, משיטת הרווארד'],
+['כשמעירים לך מול כולם','"רשמתי. נדבר על זה בארבע עיניים עוד מעט?"','שומרים על קור רוח ומעבירים את השיחה לפרטי, בלי להתגונן מול קהל.','מתחבר ל: קול ה־DJ של ווס'],
+['כשתמיד מפילים עליך את אותה מטלה','"הפעם בכיף. בפעם הבאה נעשה רוטציה?"','לא נלחמים על הפעם הזאת, קובעים כלל הוגן להמשך.','מתחבר ל: קריטריונים הוגנים, משיטת הרווארד'],
+['כששיחות החולין עם מנהלים מביכות','"שמעתי על הנושא הזה, זה מזכיר לי את מה שקרה ב..."','מגיעים עם נושא אחד מוכן, כמו כותרת שקראת בבוקר או משהו מהתחום, וממשיכים בשאלה שמזמינה סיפור.','מתחבר ל: שאלות עמוקות של דוהיג']];
+$('#bossList').innerHTML=BOSS.map(([s,q,w,t],i)=>`<article class="bc"><div class="bhead"><span class="bn">${i+1}</span><h3>${s}</h3></div><div class="say" tabindex="0"><span class="lbl">מה אומרים</span><p>${q}</p></div><p class="why"><b>העיקרון:</b> ${w}</p><span class="src">${t}</span></article>`).join('');
+$('#practice').addEventListener('click',e=>{const b=e.currentTarget,on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));$('#bossList').classList.toggle('hide',on);document.querySelectorAll('.say.open').forEach(x=>x.classList.remove('open'));b.textContent=on?'הצג את כל המשפטים':'מצב תרגול: הסתר את המשפטים'});
+const reveal=e=>{const s=e.target.closest('.say');if(s&&$('#bossList').classList.contains('hide'))s.classList.toggle('open')};
+$('#bossList').addEventListener('click',reveal);
+$('#bossList').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal(e)}});
 
 renderAll();renderTools();fillTests();tick();
 }
