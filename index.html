@@ -193,6 +193,13 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
 .vyt{background:var(--sig);color:#141414}
 .vday{background:#34363c;color:#fff}
 .vmode{margin:-8px 0 20px;font-size:14px;color:#babcc3}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 22px;align-items:center;background:var(--dash);color:#f4f4f2;border-radius:22px;padding:14px;margin-bottom:20px;box-shadow:0 12px 32px rgba(0,0,0,.22)}
+.itx{padding:6px 8px;display:flex;flex-direction:column;gap:10px}
+.intro h2{font-size:clamp(26px,3vw,34px);color:#fff}
+.intro p{margin:0;color:#dcdde1}
+.intro .vlinks{margin-top:0}
+.intro .mem{font-size:14px;color:#babcc3;border-top:1px solid #34363c;padding-top:10px}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
 .dv{display:block;width:100%;text-align:start;margin:0 0 10px;padding:12px 14px;border-radius:16px;border:1.5px dashed var(--comm);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px;--k:var(--comm)}
 .dv b{display:block;font-size:17px}
 @media(max-width:720px){.vgrid{grid-template-columns:minmax(0,1fr)}}
@@ -217,6 +224,16 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
       </div>
       <span class="status" id="status"></span>
     </div>
+    <article class="intro" id="vid-Tr6MMsoWAog">
+      <div class="vframe" id="introFrame" style="--vb:#5f01d1;--vf:#ffffff"></div>
+      <div class="itx">
+        <span class="vtag">באפט בעצמו · ראיון ל־Yahoo Finance</span>
+        <h2>שתי העצות, מפיו</h2>
+        <p>בראיון עם אנדי סרוור, העורך הראשי של Yahoo Finance, באפט נותן עצות למי שרוצה להצליח: להשקיע בעצמך, ובמיוחד בכישורי תקשורת, ולשמור על הנפש והגוף כמו על המכונית היחידה שתקבל. הסרטון מתחיל בדיוק בקטע הזה.</p>
+        <div class="vlinks"><a class="vyt" href="https://www.youtube.com/watch?v=Tr6MMsoWAog&amp;t=46s" target="_blank" rel="noopener">פתח ביוטיוב</a></div>
+        <p class="mem">וורן באפט נפטר ב־1 בדצמבר 2026, בגיל 96. התוכנית הזאת היא דרך ליישם שתיים מהעצות שהשאיר אחריו.</p>
+      </div>
+    </article>
     <div class="stage">
       <article class="card" id="day">
         <div class="dhead">
@@ -260,14 +277,14 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
 <section class="band alt" id="advice">
   <div class="wrap">
     <h2>שתי העצות: תמסורת ומנוע</h2>
-    <p class="sub">באפט חוזר על שני הרעיונות האלה שוב ושוב, מול סטודנטים, בראיונות ובספרים. הנה מה שאמר, ומה זה אומר בפועל.</p>
+    <p class="sub">באפט חזר על שני הרעיונות האלה שוב ושוב, מול סטודנטים, בראיונות ובספרים. הנה מה שאמר, ומה זה אומר בפועל.</p>
     <div class="two">
       <article class="adv k-c">
         <div class="big"><bdi dir="ltr">+50%</bdi></div>
         <h3>תקשורת היא התמסורת</h3>
         <p>לפי באפט, הדרך הקלה להעלות את השווי שלך ב־50% לפחות היא לשפר את התקשורת, בכתב ובעל פה. אפשר להחזיק את כל כוח המוח שבעולם, אבל צריך להעביר אותו הלאה, ולדבריו התמסורת הזאת היא התקשורת.</p>
         <p class="quote">"בלי תקשורת, זה כמו לקרוץ לבחורה בחושך. שום דבר לא קורה."</p>
-        <p>הוא עצמו פחד מאוד מדיבור מול קהל. בצעירותו נרשם לקורס של דייל קרנגי שעלה 100 דולר, וזו התעודה היחידה שתלויה במשרד שלו. אחרי הקורס פשוט המשיך לדבר, עד שכבר אי אפשר היה לעצור אותו.</p>
+        <p>הוא עצמו פחד מאוד מדיבור מול קהל. בצעירותו נרשם לקורס של דייל קרנגי שעלה 100 דולר, וזו הייתה התעודה היחידה שתלויה במשרד שלו. אחרי הקורס פשוט המשיך לדבר, עד שכבר אי אפשר היה לעצור אותו.</p>
         <h4>מה זה אומר בפועל</h4>
         <ul>
           <li>מתחילים בהקשבה ובשאלות, לא בנאומים. ההבנה באה לפני השכנוע.</li>
@@ -463,7 +480,9 @@ const VIDS=[
 {id:'8jPQjjsBbIc',t:"How to stay calm when you know you'll be stressed",ch:'TED · Daniel Levitin',len:'12:21',bg:'#4a1f6e',fg:'#ffffff',day:27,he:'להישאר רגוע תחת לחץ',
  sum:'חוקר המוח דניאל לויטין מסביר שבזמן לחץ המוח מפריש קורטיזול שמערפל את החשיבה. הפתרון שלו הוא "פרה־מורטם": לחשוב מראש מה עלול להשתבש, ולהכין לזה מענה כשהראש עוד צלול.',
  ex:'יום לפני ההרצאה: רשום 3 דברים שיכולים להשתבש (שכחה, שאלה קשה, תקלה טכנית) ומה תעשה בכל אחד מהם.'}];
-const YT=id=>'https://www.youtube.com/watch?v='+id;
+const YT=(id,s)=>'https://www.youtube.com/watch?v='+id+(s?'&t='+s+'s':'');
+const INTRO={id:'Tr6MMsoWAog',s:46,ch:'Yahoo Finance',len:'',he:'באפט על שתי העצות',bg:'#5f01d1',fg:'#ffffff'};
+const ALLV=[INTRO,...VIDS];
 
 const WD=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
 const WDN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
@@ -557,22 +576,23 @@ $('#newT').addEventListener('click',()=>{let n=ti;while(n===ti)n=Math.floor(Math
 $('#go').addEventListener('click',()=>{if(timer){stop();return}if(left<=0)left=60;tick();$('#go').textContent='עצור';$('#gmsg').textContent='דבר בקול: מה? אז מה? מה עכשיו?';
   timer=setInterval(()=>{left--;tick();if(left<=0){stop();$('#gmsg').textContent='זמן! סיים במשפט אחד שמסכם את הנקודה.'}},1000)});
 
-const vFacade=v=>`<a class="vplay" href="${YT(v.id)}" target="_blank" rel="noopener" data-id="${v.id}" aria-label="צפה בסרטון: ${v.he}"><span class="vch">${v.ch}</span><span class="vbtn" aria-hidden="true"></span><span class="vlen">${v.len}</span></a>`;
+const vFacade=v=>`<a class="vplay" href="${YT(v.id,v.s)}" target="_blank" rel="noopener" data-id="${v.id}" aria-label="צפה בסרטון: ${v.he}"><span class="vch">${v.ch}</span><span class="vbtn" aria-hidden="true"></span>${v.len?`<span class="vlen">${v.len}</span>`:''}</a>`;
+$('#introFrame').innerHTML=vFacade(INTRO);
 $('#vgrid').innerHTML=VIDS.map(v=>`<article class="vc" id="vid-${v.id}"><div class="vframe" style="--vb:${v.bg};--vf:${v.fg}">${vFacade(v)}</div><div class="vbody"><span class="vtag">${v.he} · יום ${v.day} בתוכנית</span><h3>${v.t}</h3><p>${v.sum}</p>${v.note?`<p class="vnote">${v.note}</p>`:''}<p class="vex"><b>תרגיל:</b> ${v.ex}</p><div class="vlinks"><a class="vyt" href="${YT(v.id)}" target="_blank" rel="noopener">פתח ביוטיוב</a><button class="vday" data-d="${v.day}">ליום ${v.day} בלוח</button></div></div></article>`).join('');
 
 const inClaude=(()=>{try{const a=location.ancestorOrigins;if(a)for(let i=0;i<a.length;i++)if(/claude/i.test(a[i]))return true}catch(e){}return /claude/i.test(location.hostname)||/claude/i.test(document.referrer)})();
 let embedOK=!inClaude;
 const setMode=()=>{$('#vmode').textContent=embedOK?'הסרטונים מתנגנים כאן בדף. לחיצה על התמונה מפעילה את הנגן.':'בתצוגה של Claude אי אפשר להטמיע נגן יוטיוב, אז לחיצה פותחת את הסרטון ביוטיוב. באתר עצמאי (למשל ב־Vercel) הם יתנגנו כאן בדף.'};
-const restore=()=>{document.querySelectorAll('.vframe').forEach(f=>{if(f.querySelector('iframe')){const v=VIDS.find(o=>'vid-'+o.id===f.parentElement.id);f.innerHTML=vFacade(v)}})};
+const restore=()=>{document.querySelectorAll('.vframe').forEach(f=>{if(f.querySelector('iframe')){const v=ALLV.find(o=>'vid-'+o.id===f.parentElement.id);if(v)f.innerHTML=vFacade(v)}})};
 document.addEventListener('securitypolicyviolation',e=>{if(/youtube/i.test(e.blockedURI||'')&&embedOK){embedOK=false;restore();setMode()}});
 if(embedOK){try{const p=document.createElement('iframe');p.src='https://www.youtube-nocookie.com/robots.txt';p.setAttribute('aria-hidden','true');p.tabIndex=-1;p.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;border:0;left:0;top:0';document.body.appendChild(p);setTimeout(()=>p.remove(),3000)}catch(e){}}
 setMode();
-$('#vgrid').addEventListener('click',e=>{
-  const d=e.target.closest('.vday');if(d){pick(+d.dataset.d,true);return}
-  const a=e.target.closest('.vplay');if(!a||!embedOK)return;
+const play=e=>{const a=e.target.closest('.vplay');if(!a||!embedOK)return;
   e.preventDefault();
-  const f=a.parentElement,id=a.dataset.id,v=VIDS.find(o=>o.id===id);
-  f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${v.he}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
+  const f=a.parentElement,id=a.dataset.id,v=ALLV.find(o=>o.id===id);
+  f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${v.s?'&start='+v.s:''}" title="${v.he}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`};
+$('#vgrid').addEventListener('click',e=>{const d=e.target.closest('.vday');if(d){pick(+d.dataset.d,true);return}play(e)});
+$('.intro').addEventListener('click',play);
 $('#dvid').addEventListener('click',e=>{const b=e.target.closest('.dv');if(!b)return;const c=document.getElementById('vid-'+b.dataset.v);if(c)c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
 
 renderAll();renderTools();fillTests();tick();
