@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ינואר של באפט</title>
+<meta name="description" content="31 ימים לתקשורת טובה יותר ולגוף חזק יותר, לפי שתי העצות של וורן באפט.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ינואר של באפט">
+<meta property="og:description" content="31 ימים לתקשורת טובה יותר ולגוף חזק יותר, לפי שתי העצות של וורן באפט.">
+<meta property="og:image" content="https://almog-arazi.github.io/warren-buffett-tips/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://almog-arazi.github.io/warren-buffett-tips/">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a coach's plan with energy, tidy and usable every morning
+   IDEA Buffett's own metaphors: the one car you get for life (body) and the transmission (communication), as a service booklet + dashboard
+   PICTURE dark car dashboard with two dials (transmission, engine) and an odometer, beside today's service card
+   COLOUR white ground, signal-red paint band, cobalt = communication, red = body, road-yellow marks today and perfect days
+   TYPE Secular One (road-sign Hebrew) + Rubik
+   LAYOUT laptop: title across the red band, today's card + dashboard side by side; phone: title, card, dashboard */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#17181c,#f1f1ee);--mute:light-dark(#5a5d65,#a7aab1);--line:light-dark(#e3e3e7,#2c2e33);--card:light-dark(#ffffff,#1b1c20);--paint:light-dark(#cf2e1d,#8e1d13);--tint:light-dark(#fdf0ee,#191312);--comm:light-dark(#1d56d8,#82a8ff);--body:light-dark(#cf2e1d,#ff7058);--good:light-dark(#0f7a45,#52d48f);--sig:#ffd23f;--dash:#1c1d21;--chk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Secular One",Rubik,sans-serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--comm);outline-offset:2px}
+.band{padding-block:clamp(30px,4.5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+.hero{background:var(--paint);color:#fff;padding-top:18px}
+.nav{display:flex;gap:6px;padding-bottom:6px;margin-bottom:20px}
+.nav a{flex:none;color:#fff;text-decoration:none;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.15);font-weight:500;font-size:15px}
+.nav a:hover{background:rgba(255,255,255,.28)}
+.nav a:focus-visible{outline-color:#fff}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:22px}
+.hero h1{font-size:clamp(36px,5vw,52px)}
+.lead{margin:10px 0 0;font-size:18px;max-width:52ch}
+.status{background:var(--sig);color:#18181a;font-weight:700;padding:9px 15px;border-radius:12px;white-space:nowrap}
+.stage{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.card{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(16px,2.2vw,24px);box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.dhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:10px 14px;margin-bottom:14px}
+.wk{margin:0 0 4px;color:var(--mute);font-size:14px;font-weight:500}
+.dhead h2{font-size:clamp(26px,3vw,32px)}
+.arrows{display:flex;gap:6px}
+.btn{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;font-size:15px;cursor:pointer;white-space:nowrap}
+.btn:hover{background:color-mix(in srgb,var(--ink) 7%,var(--card))}
+.btn:disabled{opacity:.4;cursor:default}
+.m{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:14px;border-radius:16px;margin-bottom:10px;cursor:pointer;border:1px solid var(--line);background:color-mix(in srgb,var(--k) 7%,var(--card))}
+.m.c,.tool.c,.k-c,.pill.c,.dots .c{--k:var(--comm)}
+.m.b,.tool.b,.k-b,.pill.b,.dots .b{--k:var(--body)}
+.m input{appearance:none;width:30px;height:30px;margin:2px 0 0;border-radius:9px;border:2px solid var(--k);background:var(--card);cursor:pointer}
+.m input:checked,.pill input:checked{background:var(--k) var(--chk) center/80% no-repeat;border-color:var(--k)}
+.tag{display:block;font-size:13px;font-weight:700;color:var(--k);margin-bottom:2px}
+.m b{display:block;font-size:18px;line-height:1.3}
+.m:has(input:checked) b{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--k)}
+.how{display:block;margin-top:4px}
+.src{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
+.base{margin-top:14px}
+.base p{margin:0 0 8px;font-weight:700;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 12px;border-radius:999px;border:1px solid var(--line);cursor:pointer;font-size:15px;white-space:nowrap}
+.pill input{appearance:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--k);margin:0;cursor:pointer}
+.pill:has(input:checked){background:color-mix(in srgb,var(--k) 10%,var(--card));font-weight:500}
+.dash{background:var(--dash);color:#f4f4f2;border-radius:22px;padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;justify-content:space-between;gap:18px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 12px 32px rgba(0,0,0,.25)}
+.gauges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:600px;margin:0 auto}
+.stl{display:block;color:#babcc3;font-size:13px;margin-bottom:8px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.sd{background:#26272c;border:1px solid #34363c;border-radius:12px;padding:8px 2px;color:#f4f4f2;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:14px;min-height:52px;white-space:nowrap}
+.sd:hover{border-color:#6b6e76}
+.sd.sel{border-color:var(--sig);box-shadow:inset 0 0 0 1px var(--sig)}
+.sd .mt{width:72%;height:6px;border-radius:9px;background:#3a3c43;overflow:hidden}
+.sd .mt i{display:block;height:100%;background:var(--sig)}
+.g svg{width:100%;height:auto;display:block}
+.g h3{font-size:24px;text-align:center;margin-top:4px}
+.g p{margin:2px 0 0;text-align:center;color:#babcc3;font-size:14px}
+.needle{transform-origin:100px 100px;transition:transform 1s cubic-bezier(.3,1.5,.5,1)}
+.odo{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 18px;border-top:1px solid #34363c;padding-top:16px}
+.odo small{display:block;color:#babcc3;font-size:13px;margin-bottom:6px}
+.digits{display:flex;gap:4px;direction:ltr}
+.digits span{width:32px;height:42px;display:grid;place-items:center;background:#f4f4f2;color:#141518;border-radius:7px;font:700 24px/1 Rubik,sans-serif;font-variant-numeric:tabular-nums;box-shadow:inset 0 -9px 10px rgba(0,0,0,.14)}
+.stats{display:flex;gap:22px}
+.stats b{display:block;font:400 30px/1 "Secular One",Rubik,sans-serif;color:var(--sig)}
+.stats small{margin:4px 0 0}
+.band h2{font-size:clamp(28px,3.4vw,40px)}
+.sub{color:var(--mute);margin:10px 0 22px;max-width:68ch;font-size:17px}
+.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal .h{text-align:center;font-size:14px;color:var(--mute);font-weight:500}
+.day{aspect-ratio:1;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-weight:500;font-size:17px;padding:0}
+.day.we{background:var(--tint)}
+.day.full{background:color-mix(in srgb,var(--sig) 45%,var(--card))}
+.day.sel{outline:3px solid var(--ink);outline-offset:1px}
+.day.today .n{background:var(--sig);color:#18181a;border-radius:6px;padding:0 6px}
+.dots{display:flex;gap:4px}
+.dots i{width:9px;height:9px;border-radius:50%;border:1.6px solid var(--k)}
+.dots i.on{background:var(--k)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 12px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}
+.lc{background:var(--comm)}
+.lb{background:var(--body)}
+.lf{background:color-mix(in srgb,var(--sig) 70%,var(--card));border-radius:3px!important}
+.weeks{display:grid;gap:10px}
+.week{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:4px 12px;align-items:center;text-align:start;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);cursor:pointer;font-size:16px}
+.week:hover{border-color:var(--mute)}
+.week.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.week .num{font:400 32px/1 "Secular One",Rubik,sans-serif;color:var(--body);text-align:center}
+.week b{display:block;font-size:17px}
+.week .rng,.week .ln{display:block;font-size:14px;color:var(--mute)}
+.week .frac{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px;color:var(--mute)}
+.alt{background:var(--tint)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.adv{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,32px);border:1px solid var(--line)}
+.big{font:400 clamp(60px,8vw,88px)/1 "Secular One",Rubik,sans-serif;color:var(--k);margin-bottom:10px}
+.adv h3{font-size:clamp(24px,2.6vw,30px);margin-bottom:12px}
+.adv p{margin:0 0 12px}
+.quote{font-size:19px;font-weight:500;color:var(--k)}
+.adv h4{margin:18px 0 6px;font-size:16px}
+.adv ul{padding-inline-start:20px;margin:0}
+.adv li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.tool{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--card)}
+.tool h3{font-size:21px;margin:2px 0 6px}
+.tool p{margin:0}
+.duo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{padding:10px 10px;border-bottom:1px solid var(--line);text-align:start}
+th{font-size:14px;color:var(--mute);font-weight:500;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;padding:0 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);text-align:center}
+.delta{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.delta.good{color:var(--good)}
+.delta.bad{color:var(--body)}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.gen{background:var(--dash);color:#f4f4f2;border-radius:22px;padding:clamp(18px,2.6vw,28px)}
+.gen h2{color:#fff}
+.gen>p{margin:8px 0 0;color:#babcc3}
+.topic{font:400 clamp(24px,3vw,30px)/1.2 "Secular One",Rubik,sans-serif;min-height:2.4em;margin:16px 0!important;color:#fff!important}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.steps3 li{background:#2a2b31;border-radius:12px;padding:10px 12px;font-size:14px;color:#babcc3}
+.steps3 b{display:block;font-size:16px;color:#fff}
+.grow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.clock{font:700 46px/1 Rubik,sans-serif;font-variant-numeric:tabular-nums;direction:ltr}
+.gbtns{display:flex;gap:8px}
+.gbtn{min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer}
+.gbtn.p{background:var(--sig);color:#141414}
+.gbtn.s{background:#34363c;color:#fff}
+.bar{height:8px;border-radius:99px;background:#34363c;overflow:hidden;margin:16px 0 12px}
+.bar i{display:block;height:100%;background:var(--sig);transform-origin:right;transition:transform 1s linear}
+.gmsg{margin:0;color:#dfe0e4}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.books h3{font-size:24px;color:var(--k);padding-bottom:8px;border-bottom:2px solid var(--k)}
+.bk{padding:14px 0;border-bottom:1px solid var(--line)}
+.bk b{display:block;font-size:18px;direction:ltr;text-align:right}
+.bk .meta{display:block;color:var(--mute);font-size:14px}
+.bk p{margin:6px 0 0}
+.vids{background:var(--dash);color:#f4f4f2}
+.vids h2{color:#fff}
+.vids .sub{color:#babcc3}
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vc{background:#26272c;border-radius:20px;padding:12px;display:flex;flex-direction:column;gap:12px;box-shadow:inset 0 0 0 1px #34363c}
+.vframe{aspect-ratio:16/9;border-radius:14px;overflow:hidden;position:relative;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.2),transparent 55%),radial-gradient(circle at 15% 90%,rgba(0,0,0,.28),transparent 60%),var(--vb)}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none;color:var(--vf)}
+.vplay:focus-visible{outline:3px solid var(--sig);outline-offset:-3px}
+.vch{position:absolute;top:12px;inset-inline-start:14px;font-weight:700;font-size:15px}
+.vbtn{width:72px;height:72px;border-radius:50%;background:var(--vf);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .2s}
+.vbtn::after{content:"";border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent var(--vb);margin-left:6px}
+.vplay:hover .vbtn{transform:scale(1.07)}
+.vlen{position:absolute;bottom:10px;inset-inline-end:12px;background:rgba(0,0,0,.72);color:#fff;font-size:13px;font-weight:500;padding:2px 8px;border-radius:6px;direction:ltr}
+.vbody{padding:2px 8px 8px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vtag{font-size:14px;font-weight:700;color:#8fb0ff}
+.vc h3{font-family:Rubik,sans-serif;font-weight:700;font-size:19px;line-height:1.3;direction:ltr;text-align:right;color:#fff}
+.vc p{margin:0;color:#dcdde1}
+.vc .vnote{font-size:14px;color:#babcc3}
+.vex{background:#1d1e22;border-radius:12px;padding:10px 12px}
+.vex b{color:var(--sig)}
+.vlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.vlinks a,.vlinks button{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;border:0}
+.vyt{background:var(--sig);color:#141414}
+.vday{background:#34363c;color:#fff}
+.vmode{margin:-8px 0 20px;font-size:14px;color:#babcc3}
+.dv{display:block;width:100%;text-align:start;margin:0 0 10px;padding:12px 14px;border-radius:16px;border:1.5px dashed var(--comm);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px;--k:var(--comm)}
+.dv b{display:block;font-size:17px}
+@media(max-width:720px){.vgrid{grid-template-columns:minmax(0,1fr)}}
+.foot{background:var(--dash);color:#cfd0d4;font-size:15px}
+.foot p{margin:0 0 8px;max-width:80ch}
+@media(max-width:860px){.stage,.plan,.duo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two,.books{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.lead{font-size:17px}.digits span{width:28px;height:38px;font-size:21px}.steps3{grid-template-columns:minmax(0,1fr)}table{font-size:14px}th,td{padding:8px 5px}td input{max-width:72px}.day{font-size:15px;gap:4px;border-radius:10px}.dots i{width:7px;height:7px}}
+@media(prefers-reduced-motion:reduce){.needle,.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero band" id="today">
+  <div class="wrap">
+    <nav class="nav scroll" aria-label="ניווט באתר">
+      <a href="#today">היום</a><a href="#plan">לוח החודש</a><a href="#advice">שתי העצות</a><a href="#videos">סרטונים</a><a href="#tools">ארגז כלים</a><a href="#tests">מבחנים ותרגול</a><a href="#books">ספרים</a>
+    </nav>
+    <div class="top">
+      <div>
+        <h1>ינואר של באפט</h1>
+        <p class="lead">31 ימים לשתי העצות שלו: תקשורת שמעבירה הלאה את מה שיש לך בראש, וגוף שמחזיק לכל החיים. בכל יום משימה אחת לכל מסלול, 20 עד 60 דקות.</p>
+      </div>
+      <span class="status" id="status"></span>
+    </div>
+    <div class="stage">
+      <article class="card" id="day">
+        <div class="dhead">
+          <div><p class="wk" id="dWeek"></p><h2 id="dTitle"></h2></div>
+          <div class="arrows"><button class="btn" id="prev">→ הקודם</button><button class="btn" id="next">הבא ←</button></div>
+        </div>
+        <div id="missions"></div>
+        <div id="dvid"></div>
+        <div class="base"><p>הבסיס היומי</p><div class="pills" id="habits"></div></div>
+      </article>
+      <section class="dash" aria-label="לוח מחוונים">
+        <div class="gauges">
+          <div class="g"><div id="gC"></div><h3>תמסורת</h3><p>תקשורת: <span id="gcCount"></span></p></div>
+          <div class="g"><div id="gB"></div><h3>מנוע</h3><p>גוף: <span id="gbCount"></span></p></div>
+        </div>
+        <div><small class="stl" id="stripT"></small><div class="strip" id="strip"></div></div>
+        <div class="odo">
+          <div><small>מד מרחק: 10 ק״מ על כל סימון</small><div class="digits" id="odo"></div></div>
+          <div class="stats"><div><b id="best">0</b><small>רצף הכי ארוך</small></div><div><b id="perf">0</b><small>ימים מושלמים</small></div></div>
+        </div>
+      </section>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="plan">
+  <div class="wrap">
+    <h2>לוח ינואר: ארבעה שבועות וקו סיום</h2>
+    <p class="sub">כל שבוע נשען על ספר אחר בתקשורת ועל שלב אחר בכושר. לחיצה על יום מציגה את המשימות שלו למעלה. הסימונים נשמרים בדפדפן הזה בלבד.</p>
+    <div class="plan">
+      <div>
+        <div class="cal" id="cal"></div>
+        <div class="legend"><span><i class="lc"></i>משימת תקשורת</span><span><i class="lb"></i>משימת גוף</span><span><i class="lf"></i>יום מושלם: כל 5 הסימונים</span></div>
+        <button class="btn" id="reset">איפוס התקדמות</button>
+      </div>
+      <div class="weeks" id="weeks"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="advice">
+  <div class="wrap">
+    <h2>שתי העצות: תמסורת ומנוע</h2>
+    <p class="sub">באפט חוזר על שני הרעיונות האלה שוב ושוב, מול סטודנטים, בראיונות ובספרים. הנה מה שאמר, ומה זה אומר בפועל.</p>
+    <div class="two">
+      <article class="adv k-c">
+        <div class="big"><bdi dir="ltr">+50%</bdi></div>
+        <h3>תקשורת היא התמסורת</h3>
+        <p>לפי באפט, הדרך הקלה להעלות את השווי שלך ב־50% לפחות היא לשפר את התקשורת, בכתב ובעל פה. אפשר להחזיק את כל כוח המוח שבעולם, אבל צריך להעביר אותו הלאה, ולדבריו התמסורת הזאת היא התקשורת.</p>
+        <p class="quote">"בלי תקשורת, זה כמו לקרוץ לבחורה בחושך. שום דבר לא קורה."</p>
+        <p>הוא עצמו פחד מאוד מדיבור מול קהל. בצעירותו נרשם לקורס של דייל קרנגי שעלה 100 דולר, וזו התעודה היחידה שתלויה במשרד שלו. אחרי הקורס פשוט המשיך לדבר, עד שכבר אי אפשר היה לעצור אותו.</p>
+        <h4>מה זה אומר בפועל</h4>
+        <ul>
+          <li>מתחילים בהקשבה ובשאלות, לא בנאומים. ההבנה באה לפני השכנוע.</li>
+          <li>כתיבה היא אימון חשיבה: לדברי באפט, אין כמו כתיבה כדי לסדר את המחשבות.</li>
+          <li>זו מיומנות נלמדת. מתרגלים אותה כל יום, כמו שבאפט התאמן בקורס.</li>
+        </ul>
+      </article>
+      <article class="adv k-b">
+        <div class="big">1</div>
+        <h3>הגוף הוא המכונית היחידה שתקבל</h3>
+        <p>באפט מספר על שד שהופיע לו בגיל 16 והציע לו כל מכונית שירצה. יש רק מלכוד אחד: זו המכונית האחרונה שיקבל אי פעם, והיא צריכה להחזיק כל החיים. במצב כזה, הוא אומר, היית קורא את המדריך, מחליף שמן בתדירות כפולה ומטפל בכל נקודת חלודה.</p>
+        <p class="quote">"יש לך רק נפש אחת וגוף אחד, והם צריכים להחזיק כל החיים."</p>
+        <p>קל להזניח אותם במשך שנים. אבל מי שלא מטפל בגוף ובנפש, אומר באפט, ימצא אותם הרוסים אחרי ארבעים שנה, בדיוק כמו המכונית.</p>
+        <h4>מה זה אומר בפועל</h4>
+        <ul>
+          <li>טיפולים קבועים במקום תיקונים: אימון, שינה ואוכל הם החלפת השמן.</li>
+          <li>כמו בהשקעות, גם בכושר הריבית דריבית מתחילה לעבוד מוקדם.</li>
+          <li>הנפש היא חלק מהמכונית. שינה ומנוחה שומרות גם עליה.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band vids" id="videos">
+  <div class="wrap">
+    <h2>4 סרטונים לתקשורת ולביטחון</h2>
+    <p class="sub">כ־40 דקות צפייה בסך הכול. כל סרטון משויך ליום בתוכנית ומגיע עם תרגיל אחד שהופך את הצפייה לפעולה.</p>
+    <p class="vmode" id="vmode"></p>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="tools">
+  <div class="wrap">
+    <h2>ארגז כלים: <span id="toolN"></span> טכניקות מ־10 ספרים</h2>
+    <p class="sub">כל טכניקה שמופיעה בתוכנית, מתומצתת לפעולה אחת שאפשר לעשות כבר היום.</p>
+    <div class="chips" id="chips"><button class="chip" data-f="all" aria-pressed="true">הכל</button><button class="chip" data-f="c" aria-pressed="false">תקשורת</button><button class="chip" data-f="b" aria-pressed="false">גוף</button></div>
+    <div class="tools" id="tlist"></div>
+  </div>
+</section>
+
+<section class="band alt" id="tests">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <h2>מבחן לפני ואחרי</h2>
+        <p class="sub">ממלאים ב־1 בינואר וחוזרים על המבחן ב־30 בינואר. השינוי מחושב לבד.</p>
+        <div class="scroll"><table><thead><tr><th>מדד</th><th>1 בינואר</th><th>30 בינואר</th><th>שינוי</th></tr></thead><tbody id="tbody"></tbody></table></div>
+        <p class="note">בדופק במנוחה ובמילות מילוי, ירידה היא שיפור.</p>
+      </div>
+      <div class="gen">
+        <h2>דקה של דיבור ספונטני</h2>
+        <p>נושא אקראי, דקה אחת ומבנה של שלושה חלקים. מדברים בקול, ואפשר גם להקליט.</p>
+        <p class="topic" id="topic"></p>
+        <ol class="steps3"><li><b>מה?</b>הנקודה במשפט אחד</li><li><b>אז מה?</b>למה זה חשוב</li><li><b>מה עכשיו?</b>מה עושים עם זה</li></ol>
+        <div class="grow"><span class="clock" id="clock">1:00</span><div class="gbtns"><button class="gbtn p" id="go">התחל דקה</button><button class="gbtn s" id="newT">נושא חדש</button></div></div>
+        <div class="bar"><i id="barI"></i></div>
+        <p class="gmsg" id="gmsg">קח 5 שניות לחשוב על הנקודה, ואז התחל.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="books">
+  <div class="wrap">
+    <h2>הספרים שמאחורי התוכנית</h2>
+    <p class="sub">חמישה ספרים לכל מסלול. מכל אחד לקחנו רק את מה שאפשר לתרגל בחודש אחד.</p>
+    <div class="books"><div class="k-c"><h3>תקשורת</h3><div id="bc"></div></div><div class="k-b"><h3>גוף</h3><div id="bb"></div></div></div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p>התוכנית מבוססת על סיכומי הספרים ועל דברים שבאפט אמר בראיונות ובספרים. היא לא מחליפה ייעוץ רפואי. אם יש לך מגבלה או מצב רפואי, התייעץ עם רופא לפני אימונים עצימים, והתאם משקלים וזמנים לרמה שלך.</p>
+    <p>ההתקדמות ותוצאות המבחנים נשמרות רק בדפדפן הזה.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const KEY='buffett-jan27-v1';
+let st={d:{},t:{},sel:1};
+try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&typeof o==='object')st={d:o.d||{},t:o.t||{},sel:o.sel||1}}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+
+const WEEKS=[
+{n:1,a:1,z:7,name:'יסודות',c:'קרנגי: להתעניין ולהקשיב',b:'הרגלים, שינה ובסיס כוח'},
+{n:2,a:8,z:14,name:'שאלות ולולאות',c:'דוהיג: סוגי שיחה ולולאת הבנה',b:'בסיס אירובי בזון 2'},
+{n:3,a:15,z:21,name:'אמפתיה טקטית',c:'ווס: מראה, תיוג ושתיקה',b:'כוח, יציבות ואינטרוולים'},
+{n:4,a:22,z:28,name:'לספר ולהציג',c:'גאלו ואברהמס: מבנה וסיפור',b:'אוכל ושינה כמו באזורים הכחולים'},
+{n:5,a:29,z:31,name:'קו הסיום',c:'שיחת עומק והסרטון השני',b:'מבחן חוזר ותכנון פברואר'}];
+
+const DAYS=[
+{c:['צילום נקודת פתיחה','צלם סרטון של 2 דקות שבו אתה מסביר במה אתה עובד למישהו מחוץ לתחום. ספור כמה פעמים אמרת "אממ" או "כאילו", ורשום בטבלת המבחנים.','Talk Like TED · גאלו'],b:['מבחן נקודת פתיחה','רשום בטבלה: מקסימום שכיבות סמיכה, פלאנק בשניות, תלייה חופשית על מתח ודופק במנוחה בבוקר. אחר כך הליכה קלה של 30 דקות.','Outlive · עטיה']},
+{c:['שאלה עמוקה לשולחן','בארוחה עם משפחה או חברים, שאל שאלה אחת על חוויה או ערך ולא על עובדות. למשל: "מה הכי הפתיע אותך השנה?" ותן לתשובה להתפתח.','Supercommunicators · דוהיג'],b:['עיצוב הסביבה','הכן מראש את בגדי האימון, בחר שעת שינה ושעת יקיצה קבועות לכל החודש, וכוון שעון מעורר גם ללכת לישון. הטלפון נטען מחוץ לחדר השינה.','Atomic Habits · קליר, Why We Sleep · ווקר']},
+{c:['עניין אמיתי','בכל שיחה היום, שאל לפחות שאלת המשך אחת לפני שאתה מדבר על עצמך. שים לב מה אתה לומד על אנשים שחשבת שאתה מכיר.','איך לרכוש ידידים · קרנגי'],b:['כוח A: רגליים','סקוואט, דדליפט רומני ולאנג׳ים, 3 סטים של 8 עד 12 חזרות, ובסוף גשר עכוז. בחר משקל שמשאיר 2 חזרות ברזרבה.','Outlive · עטיה']},
+{c:['שלושה שמות','קלוט את השם של 3 אנשים שאתה פוגש היום, חזור עליו בקול כששמעת אותו והשתמש בו שוב לפני הפרידה. בערב רשום אותם.','איך לרכוש ידידים · קרנגי'],b:['זון 2: 30 דקות','הליכה מהירה, אופניים או אליפטי בקצב שבו אפשר לדבר במשפטים מלאים אבל לא לשיר.','Outlive · עטיה']},
+{c:['להקשיב יותר מלדבר','בפגישה או בשיחה אחת היום, דבר רק כחמישית מהזמן. אחריה כתוב שלושה דברים שלמדת מהצד השני.','איך לרכוש ידידים · קרנגי'],b:['כוח B: פלג עליון ויציבות','שכיבות סמיכה, חתירה ולחיצת כתפיים, 3 סטים. אחר כך דד באג ופלאנק צידי, 3 סבבים.','Outlive · עטיה']},
+{c:['לדבר בעולם שלו','לפני שיחה שבה אתה רוצה משהו, כתוב משפט אחד על מה שחשוב לצד השני, ופתח בזה.','איך לרכוש ידידים · קרנגי'],b:['זון 2: 35 דקות','אותו קצב שיחה. אם אפשר, בחוץ ובאור יום.','Outlive · עטיה']},
+{c:['סיכום שבוע בכתב','כתוב סיכום של 150 מילים על השבוע לחבר חכם שלא מכיר את התחום שלך, ואז מחק שליש מהמילים.','מכתבי באפט לבעלי המניות'],b:['כוח C: גוף מלא','מעגל של סקוואט, שכיבות סמיכה, חתירה ופלאנק, 3 סבבים. ובדוק: בכמה לילות עמדת בחלון השינה? אם פספסת, הכלל הוא לא לפספס פעמיים ברצף.','Atomic Habits · קליר']},
+{c:['לזהות את סוג השיחה','בשיחה או בפודקאסט, זהה איזה סוג שיחה מתנהל בכל רגע: מעשית (על מה זה באמת?), רגשית (מה אנחנו מרגישים?) או חברתית (מי אנחנו?).','Supercommunicators · דוהיג'],b:['הליכה ארוכה: 60 דקות','מסלול בטבע או בעיר בקצב זון 2. אפשר עם חבר, וזה גם תרגול שיחה.','The Blue Zones · ביוטנר']},
+{c:['שתי שאלות עמוקות','שאל שני אנשים שאלה שמזמינה סיפור, כמו "איך הגעת ל...?" או "מה גרם לך להחליט...?". שים לב איך השיחה משתנה.','Supercommunicators · דוהיג'],b:['מנוחה ותכנון','20 דקות מוביליטי. אחר כך קבע ביומן את כל אימוני השבוע בפורמט "אעשה X בשעה Y במקום Z".','Atomic Habits · קליר']},
+{c:['לולאת הבנה','פעמיים היום: שאל שאלה, חזור על התשובה במילים שלך ושאל "הבנתי נכון?". אל תמשיך הלאה עד שהתשובה היא כן.','Supercommunicators · דוהיג'],b:['כוח A: עוד קצת','אותם תרגילים כמו ביום 3, עם עוד משקל או עוד 2 חזרות בכל סט.','Outlive · עטיה']},
+{c:['שאלה לפני תשובה','כשמבקשים ממך משהו, שאל קודם שאלת הבהרה אחת, למשל "מה הכי חשוב לך בזה?", ורק אז ענה.','Supercommunicators · דוהיג'],b:['זון 2: 40 דקות','קצב שיחה. אם הנשימה כבדה מכדי לדבר, האט.','Outlive · עטיה']},
+{c:['לשמוע את הרגש','בשיחה אחת, שים לב לרגש שמתחת למילים, וענה קודם לו ורק אחר כך לתוכן.','Supercommunicators · דוהיג'],b:['כוח B: פלג עליון ויציבות','כמו ביום 5, עם התקדמות קטנה. הוסף עמידה על רגל אחת, 30 שניות לכל צד.','Outlive · עטיה']},
+{c:['שתי דקות בלי פתרונות','כשמישהו משתף בבעיה, בשתי הדקות הראשונות רק שאל ושקף. בשיחה רגשית אנשים מחפשים הבנה, לא עצה.','Supercommunicators · דוהיג'],b:['זון 2: 40 דקות ומתיחות','ובסוף 10 דקות מתיחות לירכיים ולגב.','Outlive · עטיה']},
+{c:['מכנה משותף קודם','עם אדם חדש או במחלוקת, מצא קודם דבר משותף אחד (רקע, מטרה או חוויה) ורק אז היכנס לתוכן.','Supercommunicators · דוהיג'],b:['כוח C וקפאין עד הצהריים','מעגל גוף מלא. ומהיום, הקפה האחרון עד 12:00.','Why We Sleep · ווקר']},
+{c:['מראה','שלוש פעמים היום: חזור על 1 עד 3 המילים האחרונות של בן השיח בטון שואל, ושתוק. תראה כמה הוא מוסיף מעצמו.','Never Split the Difference · ווס'],b:['טיול: 60 עד 75 דקות','הליכה ארוכה בקצב נוח, עדיף עם עליות.','The Blue Zones · ביוטנר']},
+{c:['קול ה־DJ של הלילה','הקלט את עצמך אומר משפט קשה ("אני לא יכול להסכים לזה") בקול איטי, נמוך ורגוע. נסה עד שזה נשמע בטוח ולא מתנצל.','Never Split the Difference · ווס'],b:['הכנת אוכל לשבוע','בשל סיר קטניות או עדשים ודגן מלא לכמה ארוחות. הצלחת מבוססת על צמחים, והבשר הוא תוספת.','The Blue Zones · ביוטנר']},
+{c:['תיוג','השתמש ב"נשמע ש..." או "נראה ש..." כדי לתת שם לרגש של מישהו, ואז שתוק. לפחות פעמיים היום.','Never Split the Difference · ווס'],b:['כוח A: כבד יותר','אותם תרגילים, משקל כבד יותר וטווח של 6 עד 8 חזרות.','Outlive · עטיה']},
+{c:['"איך" ו"מה" במקום "למה"','החלף שאלות "למה" בשאלות כמו "איך נוכל...?" או "מה הכי מאתגר כאן?". "למה" נשמע כמו האשמה.','Never Split the Difference · ווס'],b:['זון 2 ואינטרוולים','20 דקות זון 2. אם כבר יש לך בסיס אירובי: 4 סבבים של 3 דקות מאמץ קשה ו־3 דקות קלות. אם לא, המשך בזון 2 עוד 20 דקות.','Outlive · עטיה']},
+{c:['שתיקה טקטית','אחרי שאתה שואל שאלה או מציע משהו, ספור בשקט עד 4 לפני שאתה ממשיך לדבר.','Never Split the Difference · ווס'],b:['כוח B: יציבות','פלג עליון, ואז דד באג, פלאנק צידי ועמידה על רגל אחת בעיניים עצומות.','Outlive · עטיה']},
+{c:['ביקורת האשמות','לפני שיחה קשה, רשום את 3 הדברים הכי שליליים שהצד השני עלול לחשוב עליך, ופתח בהם בעצמך: "אתה בטח חושב ש...".','Never Split the Difference · ווס'],b:['זון 2: 45 דקות','קצב שיחה רציף.','Outlive · עטיה']},
+{c:['להגיע ל"בדיוק"','סכם את העמדה של מישהו, גם מה שאמר וגם מה שהוא מרגיש, עד שהוא אומר "נכון" או "בדיוק".','Never Split the Difference · ווס'],b:['כוח C ותלייה','מעגל גוף מלא, ובסוף 3 סטים של תלייה חופשית על מתח. כוח האחיזה הוא מדד חשוב לאורך חיים.','Outlive · עטיה']},
+{c:['מפת מסר','בחר נושא להרצאה של 5 דקות שתעביר בסוף החודש. כתוב את המסר במשפט אחד, ומתחתיו שלוש נקודות תומכות.','Talk Like TED · גאלו'],b:['טיול ארוך: 75 דקות','עם חברים אם אפשר. החברה שלך משפיעה על ההרגלים שלך.','The Blue Zones · ביוטנר']},
+{c:['שלושה סיפורים','מצא סיפור אישי קצר לכל אחת משלוש הנקודות. סיפור זוכרים הרבה יותר טוב מנתון.','Talk Like TED · גאלו'],b:['כלל ה־80%','בכל ארוחה היום, הגש על צלחת, אכול לאט ועצור כשאתה שבע בערך 80%.','The Blue Zones · ביוטנר']},
+{c:['מה? אז מה? מה עכשיו?','השתמש במחולל הנושאים שלמטה וענה על 3 נושאים, דקה לכל אחד, במבנה: מה הנקודה, למה היא חשובה ומה הצעד הבא.','Think Faster, Talk Smarter · אברהמס'],b:['כוח A: שיא החודש','נסה שיא אישי זהיר באחד התרגילים, עם טכניקה נקייה.','Outlive · עטיה']},
+{c:['לכתוב לאחיות של באפט','כתוב עמוד אחד שמסביר נושא מורכב מהעבודה לאדם חכם שאינו מהתחום, ואז קצץ 30% מהמילים.','מכתבי באפט לבעלי המניות'],b:['זון 2: 45 דקות','אם עשית אינטרוולים בשבוע שעבר, אפשר לחזור עליהם במקום 20 הדקות האחרונות.','Outlive · עטיה']},
+{c:['חזרה מצולמת','צלם את ההרצאה. צפה פעם אחת בלי קול (שפת גוף) ופעם אחת רק בקול (קצב והפסקות). רשום תיקון אחד לכל צפייה.','Talk Like TED · גאלו'],b:['כוח B: יציבות','כמו בשבוע שעבר, עם התקדמות קטנה.','Outlive · עטיה']},
+{c:['רגע שזוכרים','הוסף להרצאה רגע מפתיע אחד: נתון מטלטל, הדגמה או חפץ. זה הרגע שאנשים יספרו עליו אחר כך.','Talk Like TED · גאלו'],b:['זון 2: 50 דקות','האימון הארוך ביותר שלך החודש בזון 2. אפשר עם פודקאסט על תקשורת.','Outlive · עטיה']},
+{c:['הרצאה מול קהל','העבר את ההרצאה מול אדם אחד או שניים. בקש מהם דבר אחד שעבד ודבר אחד לשפר.','Talk Like TED · גאלו'],b:['כוח C ובדיקת חדר השינה','מעגל גוף מלא. והערב: חדר חשוך לגמרי וקריר, בסביבות 18 מעלות.','Why We Sleep · ווקר']},
+{c:['שיחת עומק','שיחה אחד על אחד עם מישהו שחשוב לך. השתמש בכל הכלים: שאלות עמוקות, לולאת הבנה, תיוג ושתיקה.','Supercommunicators · דוהיג, Never Split the Difference · ווס'],b:['טיול ארוך או ספורט עם חברים','90 דקות של תנועה בכיף, בלי שעון.','The Blue Zones · ביוטנר']},
+{c:['הסרטון השני','צלם שוב את הסרטון של 2 הדקות מיום 1, באותו נושא. ספור מילות מילוי והשווה בטבלה.','Talk Like TED · גאלו'],b:['מבחן סיום','חזור על המבחנים של יום 1 ורשום בטבלה: שכיבות סמיכה, פלאנק, תלייה ודופק במנוחה.','Outlive · עטיה']},
+{c:['מכתב לעצמך','כתוב מה השתנה החודש, ובחר 3 הרגלים שממשיכים איתך לפברואר. נסח אותם כזהות: "אני אדם ש...".','Atomic Habits · קליר'],b:['תכנון פברואר','קבע ביומן את אימוני פברואר. הרגל שנשמט מקבל גרסה של שתי דקות, כדי לחזור למסלול.','Atomic Habits · קליר']}];
+
+const HAB=[['s','שינה בחלון הקבוע','b'],['k','8,000 צעדים','b'],['w','5 דקות כתיבה ברורה','c']];
+
+const TOOLS=[
+['c','להתעניין באמת','שאל שאלת המשך לפני שאתה מדבר על עצמך. אנשים נפתחים למי שמתעניין בהם, לא למי שמנסה לעניין אותם.','איך לרכוש ידידים · קרנגי'],
+['c','לזכור שמות','חזור על השם ברגע ששמעת אותו, והשתמש בו שוב לפני הפרידה. לכל אדם, השם שלו הוא המילה החשובה ביותר.','איך לרכוש ידידים · קרנגי'],
+['c','לדבר בעולם שלו','פתח במה שחשוב לצד השני. מה שאתה רוצה מעניין בעיקר אותך.','איך לרכוש ידידים · קרנגי'],
+['c','לא לנצח בוויכוח','בוויכוח גם המנצח מפסיד. הודה מהר בטעות, וחפש קודם נקודה שאתה מסכים איתה.','איך לרכוש ידידים · קרנגי'],
+['c','שלושה סוגי שיחה','מעשית: על מה זה באמת? רגשית: מה אנחנו מרגישים? חברתית: מי אנחנו? כשכל צד נמצא בסוג אחר, אתם לא שומעים זה את זה.','Supercommunicators · דוהיג'],
+['c','לולאת הבנה','שאל, חזור במילים שלך ושאל אם הבנת נכון. כך מוכיחים שאתה מקשיב, וגם מורידים מתח.','Supercommunicators · דוהיג'],
+['c','שאלות עמוקות','שאל על ערכים, החלטות וחוויות במקום על עובדות. "מה גרם לך לבחור בזה?" פותח יותר מ"איפה אתה עובד?".','Supercommunicators · דוהיג'],
+['c','מראה','חזור על 1 עד 3 המילים האחרונות בטון שואל, ושתוק. בן השיח ימשיך ויפרט.','Never Split the Difference · ווס'],
+['c','תיוג','"נשמע ש..." או "נראה ש...", ואז שקט. מתן שם לרגש מוריד את העוצמה שלו.','Never Split the Difference · ווס'],
+['c','שאלות "איך" ו"מה"','"איך נוכל לעשות את זה?" מזמין שיתוף פעולה. "למה עשית את זה?" מזמין התגוננות.','Never Split the Difference · ווס'],
+['c','ביקורת האשמות','אמור בעצמך את הדברים השליליים שהצד השני עלול לחשוב עליך, לפני שהוא אומר אותם.','Never Split the Difference · ווס'],
+['c','קול ה־DJ','ברגעים מתוחים: איטי, נמוך ורגוע. הקול שלך משפיע על מצב הרוח של הצד השני.','Never Split the Difference · ווס'],
+['c','שתיקה','אחרי שאלה או הצעה, תן לשקט לעבוד. מי שממלא את השקט בדרך כלל מוסיף מידע.','Never Split the Difference · ווס'],
+['c','כלל השלוש','מסר אחד ושלוש נקודות תומכות. שלוש זה מה שזיכרון העבודה מחזיק בנוחות.','Talk Like TED · גאלו'],
+['c','כלל 18 הדקות','מגבלת זמן מכריחה אותך לבחור. אם חייבים יותר, שבור את הקצב כל 10 דקות עם סיפור או הדגמה.','Talk Like TED · גאלו'],
+['c','סיפורים','עטוף כל נקודה בסיפור אישי. את הסיפור זוכרים הרבה אחרי שהנתון נשכח.','Talk Like TED · גאלו'],
+['c','מה? אז מה? מה עכשיו?','מבנה לתשובה ספונטנית: הנקודה, למה היא חשובה ומה הצעד הבא.','Think Faster, Talk Smarter · אברהמס'],
+['c','לכתוב כדי לחשוב','באפט כותב את המכתבים שלו כאילו לאחיותיו, אנשים חכמים שאינם מהתחום. הכתיבה חושפת איפה החשיבה עוד לא ברורה.','מכתבי באפט לבעלי המניות'],
+['b','ארבעת החוקים','כדי לבנות הרגל: ברור, מושך, קל ומספק. כדי לשבור הרגל: הפוך את ארבעתם.','Atomic Habits · קליר'],
+['b','חיבור הרגלים','"אחרי [הרגל קיים], אעשה [הרגל חדש]". למשל: אחרי הקפה של הבוקר, 10 סקוואטים.','Atomic Habits · קליר'],
+['b','כלל שתי הדקות','כל הרגל חדש מתחיל בגרסה של פחות משתי דקות. קודם להופיע, אחר כך לשפר.','Atomic Habits · קליר'],
+['b','לא לפספס פעמיים','פספוס אחד הוא תקלה. פספוס שני ברצף הוא תחילתו של הרגל חדש.','Atomic Habits · קליר'],
+['b','כוונת יישום','"אעשה X בשעה Y במקום Z". תוכנית ברורה עדיפה על מוטיבציה.','Atomic Habits · קליר'],
+['b','זון 2','מאמץ שבו אפשר לדבר במשפטים אבל לא לשיר. היעד לטווח ארוך: לפחות כ־3 שעות בשבוע.','Outlive · עטיה'],
+['b','VO2 max','אינטרוולים קשים של 3 עד 8 דקות, פעם או פעמיים בשבוע, אחרי שבנית בסיס אירובי.','Outlive · עטיה'],
+['b','כוח ויציבות','רוב הזמן כוח, וחלק קטן ממנו יציבות ושיווי משקל. אחיזה ותלייה על מתח הן מדד טוב להתקדמות.','Outlive · עטיה'],
+['b','שינה סדירה','אותה שעת שינה ויקיצה כל יום, כולל בסופ״ש. אם בוחרים רק טיפ אחד, זה הטיפ.','Why We Sleep · ווקר'],
+['b','חושך, קור וקפאין מוקדם','חדר חשוך וקריר, בסביבות 18 מעלות. קפאין רק עד הצהריים. אלכוהול פוגע בשנת החלום.','Why We Sleep · ווקר'],
+['b','לא להתהפך במיטה','לא נרדמת אחרי כ־20 דקות? קום, עשה משהו רגוע באור עמום וחזור כשאתה עייף.','Why We Sleep · ווקר'],
+['b','לזוז באופן טבעי','בנה סביבה שמזיזה אותך: מדרגות, הליכה לפגישות, פחות ישיבה רצופה.','The Blue Zones · ביוטנר'],
+['b','כלל ה־80%','עצור כשאתה שבע בערך 80%. הגש על צלחת ואכול לאט.','The Blue Zones · ביוטנר'],
+['b','צלחת צמחית','קטניות, ירקות ודגנים מלאים בבסיס, ובשר כתוספת.','The Blue Zones · ביוטנר'],
+['b','חגיגה מיידית','רגע קטן של סיפוק מיד אחרי הביצוע מקבע את ההרגל.','Tiny Habits · פוג']];
+
+const BOOKS={bc:[
+['How to Win Friends and Influence People','דייל קרנגי, 1936','הקלאסיקה של יחסים בין אנשים. באפט עבר את קורס הדיבור של קרנגי. מכאן העניין הכנה, השמות וההקשבה של שבוע 1.'],
+['Supercommunicators','צ׳ארלס דוהיג, 2024','שלושה סוגי שיחה, לולאת הבנה ושאלות עמוקות. הבסיס לשבוע 2.'],
+['Never Split the Difference','כריס ווס, 2016','אמפתיה טקטית ממי שהיה מנהל משא ומתן בחטיפות ב־FBI: מראה, תיוג ושאלות "איך". הבסיס לשבוע 3.'],
+['Talk Like TED','קרמיין גאלו, 2014','מה שעובד בהרצאות TED: כלל השלוש, 18 דקות וסיפורים. הבסיס לשבוע 4.'],
+['Think Faster, Talk Smarter','מאט אברהמס, 2023','דיבור ספונטני בלי לקפוא. מכאן המבנה של מחולל הדקה.']],
+bb:[
+['Outlive','פיטר עטיה, 2023','ארבעה רכיבים לכושר לאורך חיים: כוח, יציבות, זון 2 ו־VO2 max. מכאן מבנה האימונים.'],
+['Atomic Habits','ג׳יימס קליר, 2018','ארבעה חוקים לשינוי הרגלים, חיבור הרגלים וכלל שתי הדקות. מכאן הבסיס היומי.'],
+['Why We Sleep','מתיו ווקר, 2017','שינה כבסיס לבריאות, והטיפ הראשון בה הוא שעות קבועות. מכאן חלון השינה.'],
+['The Blue Zones','דן ביוטנר, 2008','מה משותף לאזורים שבהם אנשים חיים הכי הרבה: תנועה טבעית, כלל ה־80% וצלחת צמחית.'],
+['Tiny Habits','בי. ג׳יי. פוג, 2019','התחלות זעירות וחגיגה קטנה מיד אחרי הביצוע.']]};
+
+const TESTS=[['push','שכיבות סמיכה (מקסימום)','up'],['plank','פלאנק (שניות)','up'],['hang','תלייה על מתח (שניות)','up'],['hr','דופק במנוחה בבוקר','down'],['filler','מילות מילוי ב־2 דקות','down'],['conf','ביטחון בדיבור (1 עד 10)','up']];
+
+const TOPICS=['הדבר הכי טוב שלמדת השנה','איך היית מסביר בינה מלאכותית לסבתא שלך','ספר שהשפיע עליך','מקום שהיית רוצה לחזור אליו','טעות שלימדה אותך משהו','למה כדאי לקום מוקדם, או שלא','הכלי שאתה לא יכול לעבוד בלעדיו','דבר אחד שהיית משנה בעיר שלך','הארוחה המושלמת','מנהיג שאתה מעריך, ולמה','הרגל אחד שכל אחד צריך','איך נראה יום עבודה טוב','האם עבודה מהבית עדיפה','הסבר מה זה API למישהו לא טכני','מה היית עושה בשבוע חופש בלי טלפון','בעיה בעולם שהיית רוצה לפתור','שכנע אותי לנסות ספורט חדש','המצאה שהייתה צריכה כבר להיות קיימת','מה הופך מתנה לטובה','חוויה שבנתה אותך'];
+
+const VIDS=[
+{id:'l_NYrWqUR40',t:'3 tips to boost your confidence',ch:'TED-Ed',len:'4:17',bg:'#f2ecd8',fg:'#1b3fa8',day:1,he:'שלוש דרכים לבנות ביטחון',
+ sum:'לפי הסרטון, הביטחון נבנה מגנטיקה, מהסביבה ומהבחירות שלנו. שלושת הטיפים: חיזוק מהיר לפני אתגר (תנוחה זקופה ודמיון של הצלחה), אמונה שאפשר להשתפר, ותרגול של כישלון כדי ללמוד ממנו.',
+ note:'המחקר על "תנוחות כוח" שנוי במחלוקת, אז כדאי להתייחס אליהן כחימום ולא כקסם.',
+ ex:'לפני הסרטון של יום 1: דקה של חימום (עמידה זקופה, נשימה, דמיון של פתיחה טובה), ורק אז מצלמים.'},
+{id:'cfzLFXNchAs',t:'10 Psychology Tricks to Build Unstoppable Confidence',ch:'TopThink',len:'11:07',bg:'#1e1e20',fg:'#e0352b',day:2,he:'10 טריקים פסיכולוגיים לביטחון',
+ sum:'ביטחון שלא תלוי במראה או בכסף: להפסיק להשוות את עצמך לאחרים, לזכור שהקול הרם בחדר הוא לא בהכרח הבטוח ביותר, לרסן אמונות מגבילות, להתחייב עד הסוף ולשחרר את מה שלא בשליטתך.',
+ ex:'כתוב אמונה מגבילה אחת על הדיבור שלך ("אני לא טוב מול קהל"), ולידה הוכחה אחת שסותרת אותה.'},
+{id:'BLBRRNwMZNE',t:'HARVARD negotiators explain: How to get what you want every time',ch:'Little Bit Better',len:'11:30',bg:'#1f5a3a',fg:'#fff3d1',day:16,he:'משא ומתן בשיטת הרווארד',
+ sum:'ויליאם יורי ורוג׳ר פישר, מייסדי פרויקט המשא ומתן של הרווארד ומחברי Getting to Yes, מסבירים למה כדאי לחפש את האינטרסים שמאחורי העמדות. כשמדברים בגלוי על מה שכל צד באמת צריך, אפשר למצוא פתרון ששני הצדדים מרוויחים ממנו.',
+ ex:'לפני שיחה חשובה, כתוב בשתי עמודות את העמדה שלך ואת האינטרס שמאחוריה. אחר כך נחש את אותם שני דברים אצל הצד השני. מתחבר לטכניקות של ווס מהשבוע הזה.'},
+{id:'8jPQjjsBbIc',t:"How to stay calm when you know you'll be stressed",ch:'TED · Daniel Levitin',len:'12:21',bg:'#4a1f6e',fg:'#ffffff',day:27,he:'להישאר רגוע תחת לחץ',
+ sum:'חוקר המוח דניאל לויטין מסביר שבזמן לחץ המוח מפריש קורטיזול שמערפל את החשיבה. הפתרון שלו הוא "פרה־מורטם": לחשוב מראש מה עלול להשתבש, ולהכין לזה מענה כשהראש עוד צלול.',
+ ex:'יום לפני ההרצאה: רשום 3 דברים שיכולים להשתבש (שכחה, שאלה קשה, תקלה טכנית) ומה תעשה בכל אחד מהם.'}];
+const YT=id=>'https://www.youtube.com/watch?v='+id;
+
+const WD=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
+const WDN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const wdOf=d=>(d+4)%7;
+const weekOf=d=>WEEKS.find(w=>d>=w.a&&d<=w.z);
+const rec=d=>st.d[d]||{};
+const now=new Date();
+const inJan=now.getFullYear()===2027&&now.getMonth()===0;
+const todayN=inJan?now.getDate():0;
+let sel=inJan?todayN:Math.min(31,Math.max(1,parseInt(st.sel,10)||1));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const ARC='M30.7 140A80 80 0 1 1 169.3 140';
+const ticks=Array.from({length:9},(_,i)=>{const t=(210-240*i/8)*Math.PI/180;const p=r=>[(100+r*Math.cos(t)).toFixed(1),(100-r*Math.sin(t)).toFixed(1)];const a=p(52),b=p(i%4===0?64:60);return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}"/>`}).join('');
+const gauge=(id,col)=>`<svg viewBox="0 0 200 160" aria-hidden="true"><path d="${ARC}" fill="none" stroke="#34363c" stroke-width="14" stroke-linecap="round"/><path id="${id}A" d="${ARC}" fill="none" stroke="${col}" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/><g stroke="#7f828b" stroke-width="2" stroke-linecap="round">${ticks}</g><g id="${id}N" class="needle"><path d="M100 46L104.5 100H95.5Z" fill="#f4f4f2"/></g><circle cx="100" cy="100" r="9" fill="#f4f4f2"/><circle cx="100" cy="100" r="4" fill="${col}"/><text id="${id}T" x="100" y="150" text-anchor="middle" fill="#f4f4f2" font-family="Secular One, Rubik, sans-serif" font-size="26">0%</text></svg>`;
+$('#gC').innerHTML=gauge('gc','#6a95ff');
+$('#gB').innerHTML=gauge('gb','#ff5c3e');
+const setG=(id,p)=>{p=Math.max(0,Math.min(1,p));$('#'+id+'A').setAttribute('stroke-dasharray',(p*100).toFixed(2)+' 100');$('#'+id+'N').style.transform=`rotate(${-120+240*p}deg)`;$('#'+id+'T').textContent=Math.round(p*100)+'%'};
+
+const renderStats=()=>{let c=0,b=0,best=0,run=0,perfect=0;
+  for(let d=1;d<=31;d++){const r=rec(d);c+=(r.c?1:0)+(r.w?1:0);b+=(r.b?1:0)+(r.s?1:0)+(r.k?1:0);if(r.c&&r.b){run++;best=Math.max(best,run)}else run=0;if(r.c&&r.b&&r.s&&r.k&&r.w)perfect++}
+  setG('gc',c/62);setG('gb',b/93);
+  $('#gcCount').textContent=`${c} מתוך 62`;$('#gbCount').textContent=`${b} מתוך 93`;
+  $('#odo').innerHTML=[...String((c+b)*10).padStart(4,'0')].map(ch=>`<span>${ch}</span>`).join('');
+  $('#best').textContent=best;$('#perf').textContent=perfect};
+
+const renderDay=()=>{const x=DAYS[sel-1],w=weekOf(sel),r=rec(sel);
+  $('#dWeek').textContent=`שבוע ${w.n}: ${w.name}`;
+  $('#dTitle').textContent=`יום ${sel}, ${WDN[wdOf(sel)]} ${sel} בינואר`;
+  $('#missions').innerHTML=[['c','תקשורת',x.c],['b','גוף',x.b]].map(([k,lab,m])=>`<label class="m ${k}"><input type="checkbox" id="m-${k}" data-k="${k}"${r[k]?' checked':''}><span><span class="tag">${lab}</span><b>${m[0]}</b><span class="how">${m[1]}</span><span class="src">מקור: ${m[2]}</span></span></label>`).join('');
+  const v=VIDS.find(o=>o.day===sel);
+  $('#dvid').innerHTML=v?`<button class="dv" data-v="${v.id}"><span class="tag">סרטון היום: ${v.len} דקות צפייה</span><b>${v.he}</b><span class="src">${v.ch} · לחץ כדי לעבור לסרטון</span></button>`:'';
+  $('#habits').innerHTML=HAB.map(([k,lab,t])=>`<label class="pill ${t}"><input type="checkbox" id="h-${k}" data-k="${k}"${r[k]?' checked':''}>${lab}</label>`).join('');
+  $('#prev').disabled=sel===1;$('#next').disabled=sel===31};
+
+const renderCal=()=>{let h=WD.map(w=>`<div class="h">${w}</div>`).join('')+'<span></span>'.repeat(wdOf(1));
+  for(let d=1;d<=31;d++){const r=rec(d),full=r.c&&r.b&&r.s&&r.k&&r.w,wd=wdOf(d);
+    h+=`<button class="day${d===sel?' sel':''}${full?' full':''}${wd>=5?' we':''}${d===todayN?' today':''}" data-d="${d}" aria-pressed="${d===sel}" aria-label="יום ${WDN[wd]}, ${d} בינואר"><span class="n">${d}</span><span class="dots"><i class="c${r.c?' on':''}"></i><i class="b${r.b?' on':''}"></i></span></button>`}
+  $('#cal').innerHTML=h};
+
+const renderWeeks=()=>{$('#weeks').innerHTML=WEEKS.map(w=>{let n=0,t=0;for(let d=w.a;d<=w.z;d++){const r=rec(d);n+=(r.c?1:0)+(r.b?1:0);t+=2}
+  return `<button class="week${sel>=w.a&&sel<=w.z?' on':''}" data-d="${w.a}"><span class="num">${w.n}</span><span><span class="rng">${w.a} עד ${w.z} בינואר</span><b>${w.name}</b><span class="ln">תקשורת: ${w.c}</span><span class="ln">גוף: ${w.b}</span></span><span class="frac">${n}/${t}</span></button>`}).join('');
+  const w=weekOf(sel);let s='';
+  for(let d=w.a;d<=w.z;d++){const r=rec(d),n=['c','b','s','k','w'].filter(k=>r[k]).length;s+=`<button class="sd${d===sel?' sel':''}" data-d="${d}" aria-label="יום ${d}: ${n} מתוך 5"><span>${WD[wdOf(d)]} ${d}</span><span class="mt"><i style="width:${n*20}%"></i></span></button>`}
+  $('#strip').innerHTML=s;$('#stripT').textContent=`שבוע ${w.n}: סימונים בכל יום, מתוך 5`};
+
+const renderAll=()=>{renderStats();renderDay();renderCal();renderWeeks()};
+
+const pick=(d,scroll)=>{sel=d;st.sel=d;save();renderDay();renderCal();renderWeeks();
+  if(scroll){const c=$('#day'),r=c.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.5)c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}};
+
+$('#day').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;st.d[sel]={...rec(sel),[k]:e.target.checked?1:0};save();renderStats();renderCal();renderWeeks()});
+$('#prev').addEventListener('click',()=>{if(sel>1)pick(sel-1,false)});
+$('#next').addEventListener('click',()=>{if(sel<31)pick(sel+1,false)});
+$('#cal').addEventListener('click',e=>{const b=e.target.closest('.day');if(b)pick(+b.dataset.d,true)});
+$('#weeks').addEventListener('click',e=>{const b=e.target.closest('.week');if(b)pick(+b.dataset.d,true)});
+$('#strip').addEventListener('click',e=>{const b=e.target.closest('.sd');if(b)pick(+b.dataset.d,false)});
+
+let status;
+if(inJan)status=`יום ${todayN} מתוך 31`;
+else if(now<new Date(2027,0,1)){const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());const n=Math.round((new Date(2027,0,1)-t0)/864e5);status=n===1?'מתחילים מחר':`מתחילים בעוד ${n} ימים`}
+else status='החודש הסתיים: זמן להשוות תוצאות';
+$('#status').textContent=status;
+
+let filt='all';
+const renderTools=()=>{$('#tlist').innerHTML=TOOLS.filter(t=>filt==='all'||t[0]===filt).map(([k,n,h,s])=>`<article class="tool ${k}"><span class="tag">${k==='c'?'תקשורת':'גוף'}</span><h3>${n}</h3><p>${h}</p><span class="src">${s}</span></article>`).join('')};
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filt=b.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderTools()});
+$('#toolN').textContent=TOOLS.length;
+
+['bc','bb'].forEach(id=>{$('#'+id).innerHTML=BOOKS[id].map(([t,m,p])=>`<div class="bk"><b>${t}</b><span class="meta">${m}</span><p>${p}</p></div>`).join('')});
+
+$('#tbody').innerHTML=TESTS.map(([k,lab])=>`<tr><td>${lab}</td><td><input type="number" inputmode="decimal" id="t-${k}-a" data-t="${k}" data-p="a" aria-label="${lab}, 1 בינואר"></td><td><input type="number" inputmode="decimal" id="t-${k}-z" data-t="${k}" data-p="z" aria-label="${lab}, 30 בינואר"></td><td><bdi dir="ltr" class="delta" id="t-${k}-d">-</bdi></td></tr>`).join('');
+const delta=(k,dir)=>{const v=st.t[k]||{},el=$('#t-'+k+'-d');
+  if(v.a==null||v.z==null||v.a===''||v.z===''||isNaN(+v.a)||isNaN(+v.z)){el.textContent='-';el.className='delta';return}
+  const d=Math.round((+v.z - +v.a)*10)/10,good=dir==='up'?d>0:d<0;
+  el.textContent=(d>0?'+':'')+d;el.className='delta'+(d===0?'':good?' good':' bad')};
+const fillTests=()=>TESTS.forEach(([k,,dir])=>{const v=st.t[k]||{};$('#t-'+k+'-a').value=v.a??'';$('#t-'+k+'-z').value=v.z??'';delta(k,dir)});
+$('#tbody').addEventListener('input',e=>{const i=e.target,k=i.dataset.t;if(!k)return;st.t[k]={...(st.t[k]||{}),[i.dataset.p]:i.value};save();delta(k,TESTS.find(t=>t[0]===k)[2])});
+
+let armed=null;
+$('#reset').addEventListener('click',e=>{const b=e.currentTarget;
+  if(armed){clearTimeout(armed);armed=null;st={d:{},t:{},sel:inJan?todayN:1};save();sel=st.sel;renderAll();fillTests();b.textContent='ההתקדמות אופסה';setTimeout(()=>{b.textContent='איפוס התקדמות'},2500);return}
+  b.textContent='בטוח? לחץ שוב לאיפוס';armed=setTimeout(()=>{armed=null;b.textContent='איפוס התקדמות'},3500)});
+
+let ti=Math.floor(Math.random()*TOPICS.length),left=60,timer=null;
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+const tick=()=>{$('#clock').textContent=fmt(left);$('#barI').style.transform=`scaleX(${left/60})`};
+const stop=()=>{clearInterval(timer);timer=null;$('#go').textContent=left>0&&left<60?'המשך':'התחל דקה'};
+$('#topic').textContent=TOPICS[ti];
+$('#newT').addEventListener('click',()=>{let n=ti;while(n===ti)n=Math.floor(Math.random()*TOPICS.length);ti=n;$('#topic').textContent=TOPICS[ti];left=60;stop();tick();$('#gmsg').textContent='קח 5 שניות לחשוב על הנקודה, ואז התחל.'});
+$('#go').addEventListener('click',()=>{if(timer){stop();return}if(left<=0)left=60;tick();$('#go').textContent='עצור';$('#gmsg').textContent='דבר בקול: מה? אז מה? מה עכשיו?';
+  timer=setInterval(()=>{left--;tick();if(left<=0){stop();$('#gmsg').textContent='זמן! סיים במשפט אחד שמסכם את הנקודה.'}},1000)});
+
+const vFacade=v=>`<a class="vplay" href="${YT(v.id)}" target="_blank" rel="noopener" data-id="${v.id}" aria-label="צפה בסרטון: ${v.he}"><span class="vch">${v.ch}</span><span class="vbtn" aria-hidden="true"></span><span class="vlen">${v.len}</span></a>`;
+$('#vgrid').innerHTML=VIDS.map(v=>`<article class="vc" id="vid-${v.id}"><div class="vframe" style="--vb:${v.bg};--vf:${v.fg}">${vFacade(v)}</div><div class="vbody"><span class="vtag">${v.he} · יום ${v.day} בתוכנית</span><h3>${v.t}</h3><p>${v.sum}</p>${v.note?`<p class="vnote">${v.note}</p>`:''}<p class="vex"><b>תרגיל:</b> ${v.ex}</p><div class="vlinks"><a class="vyt" href="${YT(v.id)}" target="_blank" rel="noopener">פתח ביוטיוב</a><button class="vday" data-d="${v.day}">ליום ${v.day} בלוח</button></div></div></article>`).join('');
+
+const inClaude=(()=>{try{const a=location.ancestorOrigins;if(a)for(let i=0;i<a.length;i++)if(/claude/i.test(a[i]))return true}catch(e){}return /claude/i.test(location.hostname)||/claude/i.test(document.referrer)})();
+let embedOK=!inClaude;
+const setMode=()=>{$('#vmode').textContent=embedOK?'הסרטונים מתנגנים כאן בדף. לחיצה על התמונה מפעילה את הנגן.':'בתצוגה של Claude אי אפשר להטמיע נגן יוטיוב, אז לחיצה פותחת את הסרטון ביוטיוב. באתר עצמאי (למשל ב־Vercel) הם יתנגנו כאן בדף.'};
+const restore=()=>{document.querySelectorAll('.vframe').forEach(f=>{if(f.querySelector('iframe')){const v=VIDS.find(o=>'vid-'+o.id===f.parentElement.id);f.innerHTML=vFacade(v)}})};
+document.addEventListener('securitypolicyviolation',e=>{if(/youtube/i.test(e.blockedURI||'')&&embedOK){embedOK=false;restore();setMode()}});
+if(embedOK){try{const p=document.createElement('iframe');p.src='https://www.youtube-nocookie.com/robots.txt';p.setAttribute('aria-hidden','true');p.tabIndex=-1;p.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;border:0;left:0;top:0';document.body.appendChild(p);setTimeout(()=>p.remove(),3000)}catch(e){}}
+setMode();
+$('#vgrid').addEventListener('click',e=>{
+  const d=e.target.closest('.vday');if(d){pick(+d.dataset.d,true);return}
+  const a=e.target.closest('.vplay');if(!a||!embedOK)return;
+  e.preventDefault();
+  const f=a.parentElement,id=a.dataset.id,v=VIDS.find(o=>o.id===id);
+  f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${v.he}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
+$('#dvid').addEventListener('click',e=>{const b=e.target.closest('.dv');if(!b)return;const c=document.getElementById('vid-'+b.dataset.v);if(c)c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})});
+
+renderAll();renderTools();fillTests();tick();
+}
+</script>
+</body>
+</html>
