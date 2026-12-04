@@ -193,13 +193,14 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
 .vyt{background:var(--sig);color:#141414}
 .vday{background:#34363c;color:#fff}
 .vmode{margin:-8px 0 20px;font-size:14px;color:#babcc3}
-.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 22px;align-items:center;background:var(--dash);color:#f4f4f2;border-radius:22px;padding:14px;margin-bottom:20px;box-shadow:0 12px 32px rgba(0,0,0,.22)}
+.intro .vframe{aspect-ratio:9/16;width:min(100%,250px);justify-self:center;background:radial-gradient(circle at 70% 18%,rgba(255,210,63,.28),transparent 55%),radial-gradient(circle at 20% 85%,rgba(207,46,29,.45),transparent 60%),#26272c}
+.intro{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:12px 26px;align-items:center;background:var(--dash);color:#f4f4f2;border-radius:22px;padding:14px;margin-bottom:20px;box-shadow:0 12px 32px rgba(0,0,0,.22)}
 .itx{padding:6px 8px;display:flex;flex-direction:column;gap:10px}
 .intro h2{font-size:clamp(26px,3vw,34px);color:#fff}
 .intro p{margin:0;color:#dcdde1}
 .intro .vlinks{margin-top:0}
 .intro .mem{font-size:14px;color:#babcc3;border-top:1px solid #34363c;padding-top:10px}
-@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.intro{grid-template-columns:minmax(0,1fr)}.intro .vframe{width:min(100%,280px)}}
 .dv{display:block;width:100%;text-align:start;margin:0 0 10px;padding:12px 14px;border-radius:16px;border:1.5px dashed var(--comm);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px;--k:var(--comm)}
 .dv b{display:block;font-size:17px}
 @media(max-width:720px){.vgrid{grid-template-columns:minmax(0,1fr)}}
@@ -224,13 +225,13 @@ td input{width:100%;max-width:96px;min-height:44px;font:16px Rubik,sans-serif;pa
       </div>
       <span class="status" id="status"></span>
     </div>
-    <article class="intro" id="vid-Tr6MMsoWAog">
-      <div class="vframe" id="introFrame" style="--vb:#5f01d1;--vf:#ffffff"></div>
+    <article class="intro" id="vid-J8ZlGN_VI8I">
+      <div class="vframe" id="introFrame" style="--vb:#1c1d21;--vf:#ffd23f"></div>
       <div class="itx">
-        <span class="vtag">באפט בעצמו · ראיון ל־Yahoo Finance</span>
+        <span class="vtag">באפט בעצמו · סרטון קצר</span>
         <h2>שתי העצות, מפיו</h2>
-        <p>בראיון עם אנדי סרוור, העורך הראשי של Yahoo Finance, באפט נותן עצות למי שרוצה להצליח: להשקיע בעצמך, ובמיוחד בכישורי תקשורת, ולשמור על הנפש והגוף כמו על המכונית היחידה שתקבל. הסרטון מתחיל בדיוק בקטע הזה.</p>
-        <div class="vlinks"><a class="vyt" href="https://www.youtube.com/watch?v=Tr6MMsoWAog&amp;t=46s" target="_blank" rel="noopener">פתח ביוטיוב</a></div>
+        <p>לפני שמתחילים, שווה לשמוע את זה ממנו. אחרי הצפייה, גלול למטה למשימות של היום.</p>
+        <div class="vlinks"><a class="vyt" href="https://youtube.com/shorts/J8ZlGN_VI8I" target="_blank" rel="noopener">פתח ביוטיוב</a><a class="vday" href="https://www.youtube.com/watch?v=Tr6MMsoWAog&amp;t=46s" target="_blank" rel="noopener">הראיון המלא ב־Yahoo Finance</a></div>
         <p class="mem">וורן באפט נפטר ב־1 בדצמבר 2026, בגיל 96. התוכנית הזאת היא דרך ליישם שתיים מהעצות שהשאיר אחריו.</p>
       </div>
     </article>
@@ -481,7 +482,7 @@ const VIDS=[
  sum:'חוקר המוח דניאל לויטין מסביר שבזמן לחץ המוח מפריש קורטיזול שמערפל את החשיבה. הפתרון שלו הוא "פרה־מורטם": לחשוב מראש מה עלול להשתבש, ולהכין לזה מענה כשהראש עוד צלול.',
  ex:'יום לפני ההרצאה: רשום 3 דברים שיכולים להשתבש (שכחה, שאלה קשה, תקלה טכנית) ומה תעשה בכל אחד מהם.'}];
 const YT=(id,s)=>'https://www.youtube.com/watch?v='+id+(s?'&t='+s+'s':'');
-const INTRO={id:'Tr6MMsoWAog',s:46,ch:'Yahoo Finance',len:'',he:'באפט על שתי העצות',bg:'#5f01d1',fg:'#ffffff'};
+const INTRO={id:'J8ZlGN_VI8I',s:0,ch:'Warren Buffett',len:'',he:'באפט על שתי העצות',bg:'#1c1d21',fg:'#ffd23f'};
 const ALLV=[INTRO,...VIDS];
 
 const WD=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'];
